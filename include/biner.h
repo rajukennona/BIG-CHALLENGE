@@ -1,7 +1,7 @@
 #ifndef BINER_H
 #define BINER_H
 
-#include "data.h"
+#include "wordlib.h"
 
 #define BINER_OK         0   /* berhasil */
 #define BINER_GAGAL     -1   /* gagal */
