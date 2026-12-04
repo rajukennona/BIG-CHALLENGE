@@ -1,16 +1,11 @@
-
 #ifndef HITUNG_KATA_H
 #define HITUNG_KATA_H
 
-#include "big_challenge.h"
+#include "wordlib.h"
 
-/* Menginisialisasi kumpulan kata */
-void initWordList(WordList *list);
+#define MIN_PANJANG_KATA 4
 
-/* Membebaskan memori kumpulan kata */
-void freeWordList(WordList *list);
-
-/* Menambahkan kata atau menghitung frekuensinya */
-void addOrCountWord(WordList *list, const char *word);
+void inisialisasi_data_frekuensi(DataFrekuensi *data);
+int proses_file_teks(const char *nama_file, DataFrekuensi *data);
 
 #endif

@@ -1,4 +1,3 @@
-
 #ifndef BIG_CHALLENGE_H
 #define BIG_CHALLENGE_H
 
