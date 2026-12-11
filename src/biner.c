@@ -9,8 +9,6 @@
 static int bandingkan_kata(const DataKata *a, const DataKata *b) {
     if (a->frek != b->frek)
         return (a->frek > b->frek) ? -1 : 1;
-    if (a->panjang != b->panjang)
-        return (a->panjang > b->panjang) ? -1 : 1;
     return strcmp(a->teks, b->teks);
 }
 
